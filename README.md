@@ -18,7 +18,7 @@ Application RAG (Retrieval-Augmented Generation) permettant de poser des questio
 - `rag_pipeline.png` : schéma de l’architecture RAG
 
 ##  Vidéo de démonstration
-[Voir la vidéo ici]([https://lien-de-ma-video.com](https://drive.google.com/file/d/1oLrEr4YyA-4u79LSXDtVxaASuKXhTgAt/view?usp=drive_link))  
+[Voir la vidéo de démonstration ici](https://drive.google.com/file/d/1oLrEr4YyA-4u79LSXDtVxaASuKXhTgAt/preview)  
 ##  Conformité
 - [x] LLM open source depuis Hugging Face  
 - [x] LangChain pour l’orchestration  
