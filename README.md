@@ -1,5 +1,3 @@
-<img width="1107" height="607" alt="image" src="https://github.com/user-attachments/assets/2a4a5345-3646-4b35-ad79-741333c91cb6" /># RAG Application – Web Mining Course
-
 **Étudiante** : Shaimae Kharbouch  
 **Master** : Big Data et Systèmes Intelligents
 **Date** : Décembre 2025
